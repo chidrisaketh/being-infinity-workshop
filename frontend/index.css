@@ -7,8 +7,22 @@ h1{
     border-radius: 25px;
     width: 450px;
     overflow: hidden;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 .card img{
     width: 100%;
+}
+
+.card button{
+    padding: 15px;
+    margin-bottom: 15px;
+    width: 70%;
+}
+
+.card :hover{
+    background-color: antiquewhite;
+    cursor: pointer;
 }

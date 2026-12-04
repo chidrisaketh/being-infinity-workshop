@@ -1,7 +1,9 @@
 h1{
     color: blue;
 }
-
+body{
+    margin: 0px;
+}
 .card{
     border-style: solid;
     border-radius: 25px;
@@ -22,7 +24,25 @@ h1{
     width: 70%;
 }
 
-.card :hover{
+.card button:hover{
     background-color: antiquewhite;
     cursor: pointer;
+}
+
+.navbar{
+    border-style: solid;
+    padding: 5px;
+    text-align: center;
+    background-color: antiquewhite;
+    margin-bottom: 10%;
+}
+
+.navbar a{
+    text-decoration: none;
+    padding: 5px;
+    color: red;
+}
+
+.navbar a:hover{
+    background-color: azure;
 }

@@ -31,10 +31,10 @@ body{
 
 .navbar{
     border-style: solid;
-    padding: 5px;
+    padding: 20px;
     text-align: center;
     background-color: antiquewhite;
-    margin-bottom: 10%;
+    margin-bottom: 5%;
 }
 
 .navbar a{
